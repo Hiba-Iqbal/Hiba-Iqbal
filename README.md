@@ -1,92 +1,119 @@
-&#x20;\<div align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Hi%2C%20I](https://capsule-render.vercel.app/api?type=waving\&color=0:0F2027,50:203A43,100:2C5364\&height=200\&section=header\&text=Hi%2C%20I)'m%20Hiba%20Iqbal%20%F0%9F%91%8B&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=35" width="100%" />
-\</div>
 
-\<div align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Frontend+Developer+%7C+React.js;Full-Stack+Developer;Building+Modern+Web+Applications;Exploring+Backend+Architecture](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=22\&duration=3000\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=600\&lines=Frontend+Developer+%7C+React.js;Full-Stack+Developer;Building+Modern+Web+Applications;Exploring+Backend+Architecture)" alt="Typing SVG" />
-\</div>
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0D1117,40:161B22,75:14532D,100:238636&height=210&section=header&text=Hiba%20Iqbal&fontSize=64&fontColor=FFFFFF&fontAlignY=45&animation=fadeIn" width="100%" alt="Hiba Iqbal header" />
+</div>
 
-\<br/>
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=3FB950&center=true&vCenter=true&width=760&height=50&lines=Frontend+Developer+%7C+React.js;4%2B+Years+Frontend+Development;1%2B+Year+Full-Stack+Development;Building+Modern+%26+Scalable+Applications" alt="Developer introduction" />
+</div>
 
-### 🚀 About Me
 
-I'm a Software Developer based in **Karachi, Pakistan**, with **4+ years of experience** building responsive, high-performance web applications using **React.js**, along with backend development experience using **Node.js, Express.js, and PostgreSQL**.
-
-- 💻 Experienced in modern frontend architecture using **React.js, TypeScript, and Tailwind CSS**.
-- 🔧 Building REST APIs, database schemas, and authentication flows with **Node.js, Express.js, and PostgreSQL**.
-- ⚡ Interested in real-time communication (**Socket.IO**), clean UI/UX, and scalable system design.
-- 🐍 Currently advancing my Python and backend engineering skills through **Harvard's CS50 Python**.
+<p align="center">
+  <img src="https://img.shields.io/badge/Based%20in-Karachi%2C%20Pakistan-238636?style=flat-square&logo=googlemaps&logoColor=white" alt="Location" />
+  <img src="https://img.shields.io/badge/Experience-4%2B%20Years-0D1117?style=flat-square&logo=react&logoColor=61DAFB" alt="Experience" />
+  <img src="https://img.shields.io/badge/Open%20to-Opportunities-3FB950?style=flat-square" alt="Open to opportunities" />
+</p>
 
 ---
 
-### 🛠️ Technical Skills
+### 👩‍💻 About Me
 
-**Frontend Development**
+I'm a **Frontend & Full-Stack Developer** from Karachi, Pakistan, with **4+ years of frontend experience** (React.js) and **1+ year of full-stack experience**.
+
+I build production-ready web applications, improve performance, develop backend services, and work with databases. I enjoy solving practical problems, working closely with teams, and turning requirements into reliable products.
+
+- 🚀 Built applications across **healthcare, e-commerce, and business** domains
+- ⚡ Improved **client-side data rendering performance** in production apps
+- 🤝 Comfortable with **Agile**, team coordination, and cross-functional collaboration
+- 🎯 Passionate about **clean architecture, maintainable code, and intuitive user experiences**
+- 🌱 Currently learning **Python** through Harvard's CS50P
+
+---
+
+### 🛠️ Tech Stack
+
+<div align="center">
+
+**Frontend**
+
+<img src="https://skillicons.dev/icons?i=react,redux,js,ts,html,css,tailwind&theme=dark" alt="Frontend skills" />
 
 
+**Backend**
 
+<img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" alt="Backend skills" />
+<img src="https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socketdotio&logoColor=white" alt="Socket.IO" />
+<img src="https://img.shields.io/badge/REST_APIs-238636?style=for-the-badge" alt="REST APIs" />
 
+**Databases**
 
-\
+<img src="https://skillicons.dev/icons?i=postgres,firebase&theme=dark" alt="Databases" />
+<img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
 
+**Tools & Workflow**
 
-**Backend & Databases**
+<img src="https://skillicons.dev/icons?i=git,github,postman,jira&theme=dark" alt="Tools" />
 
+**Currently Learning**
 
+<img src="https://skillicons.dev/icons?i=py&theme=dark" alt="Python" />
 
-
-
-\
-
-
-**Tools & Languages**
-
-
-
-\
-
+</div>
 
 ---
 
 ### 🌟 Featured Project
 
+<table>
+  <tr>
+    <td>
+
 #### 🎨 Real-Time Whiteboard Collaboration
 
-A real-time collaborative whiteboard and room chat application that enables multiple users to sketch, brainstorm, and communicate simultaneously.
+A collaborative whiteboard with built-in room chat, where multiple users can sketch, brainstorm, and communicate in real time.
 
-- **Tech Stack:** `React.js` `Node.js` `Express.js` `Socket.IO` `Firebase Auth` `Rough.js`
-- **Key Highlights:**
-  - Multi-user room creation and joining.
-  - Host and guest access controls.
-  - Real-time drawing synchronization.
-  - Integrated live room chat.
-  - Collaborative canvas experience.
+- ✏️ Real-time drawing synchronization between connected users
+- 🚪 Create and join collaboration rooms
+- 🔐 Host and guest access controls
+- 💬 Integrated real-time chat
 
-🔗 [**Explore Repository**](https://github.com/Hiba-Iqbal/RealTime_WhiteBoard_Collaboration)
+**Tech:** `React.js` `Node.js` `Express.js` `Socket.IO` `Firebase Authentication` `Rough.js`
+
+<a href="https://github.com/Hiba-Iqbal/RealTime_WhiteBoard_Collaboration">
+  <img src="https://img.shields.io/badge/View%20Repository-238636?style=for-the-badge&logo=github&logoColor=white" alt="View repository" />
+</a>
+
+</td>
+  </tr>
+</table>
 
 ---
 
-### 📊 GitHub Analytics
+### 🎓 Education
 
-\<div align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=Hiba-Iqbal&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Hiba-Iqbal\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" alt="GitHub Stats" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Hiba-Iqbal&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Hiba-Iqbal\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages" /> \</div>
+**University of Karachi** — Bachelor of Software Engineering
 
-\<div align="center">   \<img width="70%" src="[https://streak-stats.demolab.com?user=Hiba-Iqbal&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Hiba-Iqbal\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak" /> \</div>
+- 📈 CGPA: **3.58 / 4.0**
+- 🏅 **Second Position in Department**
 
 ---
 
 ### 🤝 Let's Connect
 
-\<div align="center">
-&#x20; \<a href="[https://www.linkedin.com/in/hiba-iqbal-2001](https://www.linkedin.com/in/hiba-iqbal-2001)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/Hiba-Iqbal](https://github.com/Hiba-Iqbal)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub" />
-&#x20; \</a>
-&#x20; \<br/>\<br/>
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=Hiba-Iqbal&label=Profile%20Views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=Hiba-Iqbal\&label=Profile%20Views\&color=0e75b6\&style=flat)" alt="Profile Views" />
-\</div>
+<div align="center">
+  <a href="https://www.linkedin.com/in/hiba-iqbal-2001">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/Hiba-Iqbal">
+    <img src="https://img.shields.io/badge/GitHub-Follow-238636?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="mailto:hibaiqbal66@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-238636?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</div>
 
-\<div align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0F2027,50:203A43,100:2C5364\&height=120\&section=footer)" width="100%" />
-\</div>
+<br/>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:14532D,100:238636&height=100&section=footer" width="100%" alt="Footer" />
+</div>
