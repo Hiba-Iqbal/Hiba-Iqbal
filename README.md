@@ -4,7 +4,7 @@
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=3FB950&center=true&vCenter=true&width=760&height=50&lines=Frontend+Developer+%7C+React.js;4%2B+Years+Frontend+Development;1%2B+Year+Full-Stack+Development;Building+Modern+%26+Scalable+Applications" alt="Developer introduction" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1200&color=3FB950&center=true&vCenter=true&width=850&height=60&lines=4%2B+Years+Frontend+Experience+%7C+React.js;1%2B+Years+Full-Stack+Development+%7C+Node.js%2C+Express+%26+PostgreSQL;Building+Real-Time+%26+High-Performance+Web+Applications;Exploring+Backend+Architecture+%26+Harvard+CS50+Python" alt="Developer introduction" />
 </div>
 
 
