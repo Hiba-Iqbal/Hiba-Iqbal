@@ -1,11 +1,15 @@
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0D1117,40:161B22,75:14532D,100:238636&height=210&section=header&text=Hiba%20Iqbal&fontSize=64&fontColor=FFFFFF&fontAlignY=45&animation=fadeIn" width="100%" alt="Hiba Iqbal header" />
-</div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1200&color=3FB950&center=true&vCenter=true&width=850&height=60&lines=4%2B+Years+Frontend+Experience+%7C+React.js;1%2B+Years+Full-Stack+Development+%7C+Node.js%2C+Express+%26+PostgreSQL;Building+Real-Time+%26+High-Performance+Web+Applications;Exploring+Backend+Architecture+%26+Harvard+CS50+Python" alt="Developer introduction" />
+
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:050505,50:050505,50:238636,100:238636&height=220&section=header&text=Hiba%20Iqbal&fontSize=64&fontColor=FFFFFF&fontAlign=50&fontAlignY=55&animation=fadeIn" width="100%" alt="Hiba Iqbal Header" />
+
+  <br/>
+
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=238636&center=true&vCenter=true&width=1100&height=80&lines=4%2B+Years+Frontend+Development+%7C+React.js;1%2B+Years+Full-Stack+Development+%7C+Node.js%2C+Express+%26+PostgreSQL;Building+Real-Time+%26+High-Performance+Web+Applications;Exploring+Backend+Architecture+%26+Harvard+CS50+Python" alt="Typing SVG" />
+
 </div>
+
 
 
 <p align="center">
