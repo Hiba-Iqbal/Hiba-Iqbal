@@ -38,37 +38,34 @@ I build production-ready web applications, improve performance, develop backend 
 
 <div align="center">
 
-**Frontend**
+**Frontend & Frameworks**
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,redux,js,ts,html,css,tailwind&theme=dark" alt="Frontend skills" />
+<img src="https://skillicons.dev/icons?i=react,nextjs,redux,js,ts,html,css,tailwind&theme=dark" />
 
-**Backend**
+**Backend & APIs**
 
-<img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" alt="Backend skills" />
-<img src="https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socketdotio&logoColor=white" alt="Socket.IO" />
-<img src="https://img.shields.io/badge/REST_APIs-238636?style=for-the-badge" alt="REST APIs" />
+<img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" />
+<img src="https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white" />
+<img src="https://img.shields.io/badge/REST_APIs-238636?style=flat-square" />
 
-**Databases**
+**Databases & Tools**
 
-<img src="https://skillicons.dev/icons?i=postgres,firebase&theme=dark" alt="Databases" />
+<img src="https://skillicons.dev/icons?i=postgres,firebase,git,github,postman,jira&theme=dark" />
 
-**Tools & Workflow**
+**Currently Exploring**
 
-<img src="https://skillicons.dev/icons?i=git,github,postman,jira&theme=dark" alt="Tools" />
-
-**Currently Learning**
-
-<img src="https://skillicons.dev/icons?i=py&theme=dark" alt="Python" />
+<img src="https://skillicons.dev/icons?i=python&theme=dark" />
 
 </div>
 
+
 ---
 
-### 🌟 Featured Project
+### 🌟 Featured Projects
 
 <table>
   <tr>
-    <td>
+    <td width="50%" valign="top">
 
 #### 🎨 Real-Time Whiteboard Collaboration
 
@@ -79,15 +76,40 @@ A collaborative whiteboard with built-in room chat, where multiple users can ske
 - 🔐 Host and guest access controls
 - 💬 Integrated real-time chat
 
-**Tech:** `React.js` `Node.js` `Express.js` `Socket.IO` `Firebase Authentication` `Rough.js`
+**Tech:** `React.js` `Node.js` `Express.js` `Socket.IO` `Firebase Auth` `Rough.js`
 
+<a href="https://white-board-collaboration.vercel.app/" target="_blank">
+  <img src="https://img.shields.io/badge/Live_Demo-238636?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo" />
+</a>
 <a href="https://github.com/Hiba-Iqbal/RealTime_WhiteBoard_Collaboration">
+  <img src="https://img.shields.io/badge/View%20Repository-238636?style=for-the-badge&logo=github&logoColor=white" alt="View repository" />
+</a>
+
+</td>
+    <td width="50%" valign="top">
+
+#### 📰 Post Manager — AI Article Reader
+
+A responsive Next.js article reader and bookmark manager with real-time search, pagination, and AI-powered TL;DR summaries.
+
+- ✨ AI 3-bullet takeaways & tags (**Google Gemini**)
+- 🔖 Persistent bookmarks (`Context API` + `localStorage`)
+- 🔍 Instant article search, filtering & pagination
+- 🛡️ Graceful fallback text-extraction engine
+
+**Tech:** `Next.js` `React.js` `Gemini AI` `REST APIs` `CSS Modules`
+
+<a href="https://post-manager-indol.vercel.app" target="_blank">
+  <img src="https://img.shields.io/badge/Live_Demo-238636?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo" />
+</a>
+<a href="https://github.com">
   <img src="https://img.shields.io/badge/View%20Repository-238636?style=for-the-badge&logo=github&logoColor=white" alt="View repository" />
 </a>
 
 </td>
   </tr>
 </table>
+
 
 ---
 
