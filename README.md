@@ -51,7 +51,6 @@ I build production-ready web applications, improve performance, develop backend 
 **Databases**
 
 <img src="https://skillicons.dev/icons?i=postgres,firebase&theme=dark" alt="Databases" />
-<img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
 
 **Tools & Workflow**
 
