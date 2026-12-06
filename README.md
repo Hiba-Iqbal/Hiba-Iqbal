@@ -40,8 +40,7 @@ I build production-ready web applications, improve performance, develop backend 
 
 **Frontend**
 
-<img src="https://skillicons.dev/icons?i=react,redux,js,ts,html,css,tailwind&theme=dark" alt="Frontend skills" />
-
+<img src="https://skillicons.dev/icons?i=react,nextjs,redux,js,ts,html,css,tailwind&theme=dark" alt="Frontend skills" />
 
 **Backend**
 
